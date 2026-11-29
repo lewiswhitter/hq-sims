@@ -1,22 +1,17 @@
 # CONFLUENCE sweep: 1728 settings x 3 books, last 730 days of 1h bars
-Updated 2026-11-29 07:50 UTC on 16 free GitHub machines (public hq-sims repo) in 1 min. Paper maths only. Train = before 2026-03-30, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
+Updated 2026-11-29 20:50 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-03-31, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
 
 ## pionex (£200 start)
-7 of 1728 settings make money in both halves; 2 of 5 stress-tested top ones survive 2x fees.
+2 of 1728 settings make money in both halves; 1 of 2 stress-tested top ones survive 2x fees.
 Current setting: P&L £-126 (train -126, test +0), 20 trades, worst month £-67
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|---|
-| stop 1.0ATR, target 8.0R, time 120h, window 5, trend off, zone 20/80 | +3415 | +2121 | +1295 | 1010 | 17% | +142 | -654 | 15/24 | 82% | -119 |
-| stop 1.5ATR, target 8.0R, time 120h, window 5, trend off, zone 30/70 | +2471 | +1390 | +1082 | 868 | 20% | +103 | -524 | 14/24 | 66% | +1104 |
-| stop 1.5ATR, target 8.0R, time 120h, window 8, trend off, zone 30/70 | +2889 | +2364 | +525 | 1053 | 20% | +120 | -364 | 13/24 | 68% | +1271 |
-| stop 1.5ATR, target 8.0R, time 120h, window 5, trend off, zone 20/80 | +1915 | +763 | +1152 | 782 | 20% | +80 | -757 | 15/24 | 74% | -113 |
-| stop 1.5ATR, target 8.0R, time 48h, window 3, trend off, zone 30/70 | +1221 | +983 | +238 | 694 | 25% | +51 | -404 | 13/24 | 87% | -126 |
-| stop 1.5ATR, target 8.0R, time 48h, window 3, trend off, zone 20/80 | +345 | +267 | +78 | 572 | 24% | +14 | -390 | 14/24 | 89% | - |
-| stop 2.0ATR, target 1.5R, time 120h, window 2, trend off, zone 20/80 | +226 | +211 | +15 | 334 | 44% | +9 | -173 | 13/24 | 72% | - |
+| stop 1.5ATR, target 8.0R, time 120h, window 8, trend off, zone 30/70 | +2791 | +2247 | +545 | 1057 | 20% | +116 | -364 | 13/24 | 59% | +1166 |
+| stop 4.0ATR, target 4.0R, time 120h, window 8, trend off, zone 30/70 | +314 | +117 | +197 | 529 | 39% | +13 | -256 | 14/24 | 82% | -133 |
 
 ## pionex_majors (£200 start)
-316 of 1728 settings make money in both halves; 5 of 9 stress-tested top ones survive 2x fees.
+328 of 1728 settings make money in both halves; 5 of 7 stress-tested top ones survive 2x fees.
 Current setting: P&L £+609 (train +287, test +321), 120 trades, worst month £-134
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees |
@@ -25,24 +20,24 @@ Current setting: P&L £+609 (train +287, test +321), 120 trades, worst month £-
 | stop 1.5ATR, target 5.0R, time 48h, window 3, trend on, zone 30/70 | +941 | +621 | +320 | 116 | 33% | +39 | -136 | 14/24 | 43% | +639 |
 | stop 1.5ATR, target 5.0R, time 120h, window 3, trend on, zone 30/70 | +922 | +586 | +336 | 110 | 32% | +38 | -140 | 13/24 | 40% | +634 |
 | stop 2.0ATR, target 4.0R, time 120h, window 3, trend on, zone 30/70 | +1006 | +584 | +422 | 103 | 38% | +42 | -140 | 16/24 | 40% | +787 |
-| stop 2.0ATR, target 4.0R, time 120h, window 2, trend on, zone 30/70 | +888 | +547 | +340 | 62 | 45% | +39 | -77 | 13/23 | 42% | +743 |
+| stop 2.5ATR, target 3.0R, time 120h, window 5, trend off, zone 20/80 | +955 | +678 | +277 | 240 | 37% | +40 | -193 | 15/24 | 68% | -119 |
+| stop 2.0ATR, target 4.0R, time 120h, window 2, trend on, zone 30/70 | +888 | +547 | +340 | 62 | 45% | +39 | -77 | 13/23 | 42% | - |
 | stop 1.0ATR, target 8.0R, time 120h, window 3, trend on, zone 30/70 | +932 | +536 | +395 | 114 | 22% | +39 | -156 | 11/24 | 40% | - |
 | stop 1.5ATR, target 8.0R, time 120h, window 3, trend on, zone 30/70 | +1082 | +531 | +550 | 108 | 28% | +45 | -160 | 12/24 | 50% | - |
-| stop 3.0ATR, target 3.0R, time 120h, window 5, trend off, zone 20/80 | +872 | +608 | +264 | 224 | 38% | +36 | -154 | 14/24 | 56% | - |
 
 ## funded ($10000 start)
-588 of 1728 settings make money in both halves; 13 of 14 stress-tested top ones survive 2x fees.
+588 of 1728 settings make money in both halves; 12 of 13 stress-tested top ones survive 2x fees.
 Current setting: P&L $+2658 (train +751, test +1907), 109 trades, worst month $-579, 2 passes / 0 fails
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees | pass/fail |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| stop 1.5ATR, target 5.0R, time 120h, window 5, trend off, zone 30/70 | +11787 | +5660 | +6127 | 339 | 27% | +491 | -911 | 12/24 | 35% | +11515 | 14/7 |
-| stop 1.0ATR, target 8.0R, time 120h, window 5, trend off, zone 30/70 | +14621 | +4938 | +9683 | 390 | 18% | +609 | -1741 | 13/24 | 28% | +8197 | 14/8 |
-| stop 3.0ATR, target 2.0R, time 120h, window 5, trend off, zone 30/70 | +8436 | +4907 | +3530 | 261 | 43% | +352 | -982 | 16/24 | 14% | +7095 | 8/2 |
-| stop 2.5ATR, target 3.0R, time 120h, window 5, trend off, zone 30/70 | +9519 | +4893 | +4627 | 276 | 36% | +397 | -1037 | 13/24 | 29% | +8015 | 10/4 |
-| stop 1.5ATR, target 4.0R, time 120h, window 5, trend off, zone 30/70 | +9374 | +4799 | +4576 | 346 | 28% | +391 | -863 | 14/24 | 19% | +6835 | 10/4 |
-| stop 2.5ATR, target 3.0R, time 120h, window 5, trend off, zone 20/80 | +7088 | +4447 | +2641 | 236 | 36% | +295 | -992 | 15/24 | 18% | - | 7/3 |
-| stop 2.0ATR, target 3.0R, time 120h, window 5, trend off, zone 30/70 | +7469 | +4297 | +3172 | 307 | 33% | +311 | -738 | 12/24 | 19% | - | 11/6 |
-| stop 3.0ATR, target 3.0R, time 120h, window 5, trend off, zone 30/70 | +8201 | +4186 | +4015 | 248 | 38% | +342 | -1004 | 14/24 | 19% | - | 9/4 |
+| stop 2.5ATR, target 3.0R, time 120h, window 5, trend off, zone 30/70 | +10523 | +5797 | +4726 | 272 | 37% | +438 | -1037 | 14/24 | 22% | +8874 | 10/3 |
+| stop 1.5ATR, target 5.0R, time 120h, window 5, trend off, zone 30/70 | +11761 | +5536 | +6225 | 339 | 27% | +490 | -911 | 12/24 | 36% | +11522 | 14/7 |
+| stop 2.5ATR, target 3.0R, time 120h, window 5, trend off, zone 20/80 | +7527 | +4787 | +2740 | 235 | 36% | +314 | -993 | 15/24 | 17% | +6181 | 7/3 |
+| stop 3.0ATR, target 2.0R, time 120h, window 5, trend off, zone 30/70 | +8023 | +4742 | +3281 | 261 | 43% | +334 | -1050 | 15/24 | 14% | +7081 | 9/3 |
+| stop 2.0ATR, target 3.0R, time 120h, window 5, trend off, zone 30/70 | +7524 | +4254 | +3271 | 306 | 32% | +314 | -738 | 12/24 | 19% | +6714 | 11/6 |
+| stop 4.0ATR, target 2.0R, time 120h, window 5, trend off, zone 30/70 | +7791 | +4174 | +3617 | 232 | 45% | +325 | -622 | 16/24 | 12% | - | 8/2 |
+| stop 3.0ATR, target 3.0R, time 120h, window 5, trend off, zone 30/70 | +8126 | +4012 | +4114 | 247 | 38% | +339 | -1004 | 14/24 | 20% | - | 9/4 |
+| stop 1.5ATR, target 4.0R, time 120h, window 5, trend off, zone 30/70 | +8494 | +3999 | +4495 | 349 | 27% | +354 | -1030 | 14/24 | 19% | - | 9/3 |
 
 Next: Claude picks the best robust setting per book for the 16 Nov review (research/ftmo-pionex-frameworks.md). Nothing changes in the live paper bots until Lewis says yes.
