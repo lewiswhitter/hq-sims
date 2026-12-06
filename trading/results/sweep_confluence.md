@@ -1,13 +1,14 @@
 # CONFLUENCE sweep: 1728 settings x 3 books, last 730 days of 1h bars
-Updated 2026-12-06 07:57 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-04-06, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
+Updated 2026-12-06 20:52 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-04-07, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
 
 ## pionex (£200 start)
-0 of 1728 settings make money in both halves; 0 of 0 stress-tested top ones survive 2x fees.
-Current setting: P&L £-126 (train -126, test +0), 20 trades, worst month £-67
+2 of 1728 settings make money in both halves; 0 of 2 stress-tested top ones survive 2x fees.
+Current setting: P&L £-106 (train -106, test +0), 25 trades, worst month £-68
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|---|
-| none pass | | | | | | | | | | |
+| stop 2.5ATR, target 5.0R, time 120h, window 8, trend on, zone 30/70 | +950 | +550 | +399 | 647 | 28% | +38 | -480 | 14/25 | 72% | -124 |
+| stop 3.0ATR, target 8.0R, time 120h, window 8, trend off, zone 20/80 | +234 | +132 | +102 | 610 | 28% | +9 | -536 | 13/25 | 90% | -139 |
 
 ## pionex_majors (£200 start)
 240 of 1728 settings make money in both halves; 5 of 5 stress-tested top ones survive 2x fees.
@@ -25,7 +26,7 @@ Current setting: P&L £+609 (train +267, test +341), 120 trades, worst month £-
 | stop 1.5ATR, target 8.0R, time 120h, window 3, trend on, zone 30/70 | +1082 | +511 | +570 | 108 | 28% | +45 | -160 | 12/24 | 50% | - |
 
 ## funded ($10000 start)
-523 of 1728 settings make money in both halves; 13 of 13 stress-tested top ones survive 2x fees.
+523 of 1728 settings make money in both halves; 11 of 11 stress-tested top ones survive 2x fees.
 Current setting: P&L $+2658 (train +751, test +1907), 109 trades, worst month $-579, 2 passes / 0 fails
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees | pass/fail |
