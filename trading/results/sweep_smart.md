@@ -1,5 +1,5 @@
 # SMART sweep: 1296 settings, last 200 days (Hyperliquid 1h/4h + real funding, £200 per book)
-Updated 2026-12-07 08:43 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-10-01, test = after. '2x fees' = same setting with double fees.
+Updated 2026-12-07 12:10 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-10-01, test = after. '2x fees' = same setting with double fees.
 
 ## trend_lewis
 1 of 3 distinct settings make money in both halves.
@@ -49,12 +49,12 @@ Current: P&L £-104 (train -104, test +0), 118 trades, worst month £-62
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| 24h move 5% | +254 | +203 | +51 | 602 | 41% | -37 | 4/8 | 31% | +125 |
+| 24h move 5% | +259 | +205 | +54 | 602 | 41% | -37 | 4/8 | 29% | +92 |
 
 ## movers_pro
 1 of 3 distinct settings make money in both halves.
-Current: P&L £-0 (train -1, test +1), 372 trades, worst month £-16
+Current: P&L £-10 (train -10, test +0), 373 trades, worst month £-15
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| 24h move 5% | +51 | +43 | +8 | 601 | 41% | -7 | 5/8 | 13% | +36 |
+| 24h move 5% | +62 | +53 | +9 | 601 | 41% | -7 | 5/8 | 13% | +45 |
