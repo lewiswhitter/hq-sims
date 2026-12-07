@@ -545,6 +545,14 @@ def live():
         why, _ = None, print("kill switch check failed:", e)
     if why:
         events.append(f"KILL SWITCH: {why}. No new trades this run.")
+    try:  # news guard (Lewis 7 Dec: mix indicators with economic news): no new entries 1h either side of US high-impact news
+        from markets import events as macro
+        near = [e for e in macro() if e["country"] == "USD" and abs(e["t"] - now) <= 3600]
+    except Exception as e:
+        near, _ = [], print("news calendar check failed:", e)
+    if near and not why:
+        why = f"news pause: {near[0]['title']}"
+        events.append(f"NEWS PAUSE: US {near[0]['title']} within the hour. No new trades this run.")
     times = sorted({x["t"] for b in d["h1"].values() for x in b})
     last = st.get("last") or times[-1]  # first run: start from now
     for t in times:
@@ -568,6 +576,21 @@ def live():
               f"Following {len(st.get('wallets', []))} wallets, refreshed daily."])
     write_csv(books)
     msg = []
+    gate = json.loads((HERE / "pots.json").read_text()).get("copy_live", {})  # Lewis 7 Dec: yes to £20 live at 30 trades in profit
+    tr = books.get("copy_lewis", {}).get("closed", [])
+    pnl = sum(x["pnl"] for x in tr)
+    if gate and not st.get("copy_gate") and len(tr) >= gate.get("min_trades", 30) and pnl > 0:
+        st["copy_gate"] = today
+        STATE.write_text(json.dumps(st, indent=1))
+        msg.append(f"🎯 Copy bot passed the go-live bar: {len(tr)} paper trades, +£{pnl:.2f}. You said yes (7 Dec) to £{gate.get('pot_gbp', 20)} live. "
+                   "Claude is building the live route now; you'll get one message when it needs money moved or a login.")
+        try:
+            import subprocess
+            subprocess.run([sys.executable, str(HERE.parent / "village" / "board.py"), "post", "Trading", "Night Builder",
+                            f"Code job: copy_lewis passed {len(tr)} trades +£{pnl:.2f}. Lewis approved £{gate.get('pot_gbp', 20)} live (pots.json copy_live). "
+                            "Build the live copy route on the venue holding his money, ring-fenced, kill at 50% of pot, tests first."], check=False)
+        except Exception as e:
+            print("gate board post failed:", e)
     if events:
         rh = [e for e in events if " OPEN " in e and " LONG " in e and e.split(" OPEN ")[1].split()[0] in ROBINHOOD]
         msg.append("PAPER trades (no real money), SMART race:\n" + "\n".join(events)
