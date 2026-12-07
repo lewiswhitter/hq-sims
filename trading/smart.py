@@ -56,7 +56,10 @@ STRATS = {
     "movers":  {"tf": "1h", "target_r": 3.0, "max_h": 24},
     "carry":   {"tf": "1h", "target_r": 0, "max_h": 10_000},
     "vcp":     {"tf": "4h", "target_r": 20.0, "max_h": 720},   # trailing exit on the 20 EMA does the work
+    "swing":   {"tf": "1h", "target_r": 2.0, "max_h": 72},     # swing.py (Lewis 7 Dec): big-November-trade pattern, shorts only
 }
+SWING_COINS = ["BTC", "ETH", "SOL", "XRP", "DOGE", "LINK"]     # tested set (swing.py) that is also in COINS
+SWING_KW = dict(session=True, fresh=True, persist=True, which="short", stop_adr=0.75)  # best version in results/swing.md
 CARRY_LEV = {"lewis": 3.0, "pro": 1.0}
 CARRY_IN, CARRY_OUT = 0.15 / 8760, 0.03 / 8760   # hourly funding = 15% / 3% a year
 CARRY_MAX, CARRY_FLUSH = 2, 0.30
@@ -339,6 +342,15 @@ def step(books, d, t, events, allow_new=True):
             a = atr(b1[max(0, i - 60): i + 1])[-1]
             for z in SIZING:
                 try_open(f"movers_{z}", books[f"movers_{z}"], coin, s, bar["c"], bar["c"] - s * 2 * a, end, events)
+        if coin in SWING_COINS and i >= 600:  # needs ~25 days of 1h bars for the daily EMA20 / ADR20
+            try:
+                from swing import signal as swing_signal
+                s, risk = swing_signal(b1[: i + 1], **SWING_KW)
+            except Exception as e:
+                s, _ = 0, print("swing skipped:", e)
+            if s and risk > 0:
+                for z in SIZING:
+                    try_open(f"swing_{z}", books[f"swing_{z}"], coin, s, bar["c"], bar["c"] - s * risk, end, events)
         if end % 14400 == 0 and (end - 14400) in d["i4"].get(coin, {}):  # a 4h bar just closed
             b4, f4, j = d["h4"][coin], d["f4"][coin], d["i4"][coin][end - 14400]
             s, swing = sig_trend(b4, f4, j)
@@ -537,7 +549,7 @@ def live():
             print("volatile list failed:", e)
     global COINS
     COINS = list(dict.fromkeys(COINS + [c for c in st.get("vol_coins", []) if c not in COINS]))
-    d = load(10, 2)  # 4h bars cover 40 days
+    d = load(30, 2)  # 30 days of 1h bars (swing needs ~25 for its daily EMA20); 4h bars cover 60 days
     events, now = [], int(time.time())
     try:
         why = kill_switch(st)
@@ -571,7 +583,7 @@ def live():
     STATE.write_text(json.dumps(st, indent=1))
     crowd_line = "Top-wallet crowd (longs minus shorts): " + (", ".join(f"{c} {v:+d}" for c, v in sorted(net.items(), key=lambda x: -abs(x[1]))) or "none")
     mood_line = mood(d)
-    write_md(books, "SMART paper race (copy / trend / Bollinger squeeze / funding squeeze / movers / carry / VCP, your sizing vs pro)", OUT,
+    write_md(books, "SMART paper race (copy / trend / Bollinger squeeze / funding squeeze / movers / carry / VCP / swing, your sizing vs pro)", OUT,
              [mood_line, crowd_line, "Volatile Robinhood coins added today: " + (", ".join(st.get("vol_coins", [])) or "none"),
               f"Following {len(st.get('wallets', []))} wallets, refreshed daily."])
     write_csv(books)
