@@ -1,17 +1,17 @@
 # SMART sweep: 1296 settings, last 200 days (Hyperliquid 1h/4h + real funding, £200 per book)
-Updated 2026-12-07 14:09 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-10-01, test = after. '2x fees' = same setting with double fees.
+Updated 2026-12-08 02:27 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-10-02, test = after. '2x fees' = same setting with double fees.
 
 ## trend_lewis
-1 of 3 distinct settings make money in both halves.
-Current: P&L £-42 (train -36, test -6), 113 trades, worst month £-44
+0 of 3 distinct settings make money in both halves.
+Current: P&L £-109 (train -76, test -33), 82 trades, worst month £-59
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| target 3.0R | +58 | +41 | +18 | 100 | 28% | -67 | 3/8 | 35% | +47 |
+| none pass | | | | | | | | | |
 
 ## trend_pro
 0 of 3 distinct settings make money in both halves.
-Current: P&L £-12 (train -11, test -0), 105 trades, worst month £-10
+Current: P&L £-17 (train -17, test -0), 104 trades, worst month £-9
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
@@ -45,16 +45,16 @@ Current: P&L £+63 (train +61, test +1), 131 trades, worst month £-9
 
 ## movers_lewis
 1 of 3 distinct settings make money in both halves.
-Current: P&L £-105 (train -48, test -57), 277 trades, worst month £-76
+Current: P&L £-102 (train -102, test +0), 113 trades, worst month £-55
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| 24h move 5% | +312 | +254 | +57 | 602 | 41% | -37 | 5/8 | 27% | +130 |
+| 24h move 5% | +196 | +139 | +57 | 602 | 41% | -37 | 4/8 | 34% | +63 |
 
 ## movers_pro
 1 of 3 distinct settings make money in both halves.
-Current: P&L £-0 (train -2, test +1), 374 trades, worst month £-16
+Current: P&L £-9 (train -11, test +2), 373 trades, worst month £-15
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| 24h move 5% | +67 | +57 | +10 | 601 | 41% | -7 | 5/8 | 13% | +49 |
+| 24h move 5% | +52 | +42 | +10 | 601 | 41% | -7 | 5/8 | 13% | +36 |
