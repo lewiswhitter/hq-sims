@@ -1,20 +1,16 @@
 # CONFLUENCE sweep: 1728 settings x 3 books, last 730 days of 1h bars
-Updated 2026-12-08 02:27 UTC on 16 free GitHub machines (public hq-sims repo) in 1 min. Paper maths only. Train = before 2026-04-08, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
+Updated 2026-12-08 18:56 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-04-09, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
 
 ## pionex (£200 start)
-8 of 1728 settings make money in both halves; 2 of 5 stress-tested top ones survive 2x fees.
+4 of 1728 settings make money in both halves; 1 of 4 stress-tested top ones survive 2x fees.
 Current setting: P&L £-113 (train -113, test +0), 13 trades, worst month £-73
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|---|
-| stop 1.0ATR, target 8.0R, time 120h, window 5, trend off, zone 20/80 | +3293 | +1828 | +1465 | 1009 | 17% | +132 | -654 | 16/25 | 86% | -103 |
-| stop 1.5ATR, target 8.0R, time 120h, window 5, trend off, zone 30/70 | +2370 | +1193 | +1177 | 858 | 20% | +95 | -524 | 14/25 | 69% | +949 |
-| stop 1.5ATR, target 8.0R, time 120h, window 8, trend off, zone 30/70 | +2709 | +2289 | +420 | 1055 | 20% | +108 | -364 | 14/25 | 45% | +1095 |
-| stop 1.0ATR, target 8.0R, time 120h, window 8, trend off, zone 20/80 | +1724 | +1428 | +297 | 1460 | 15% | +69 | -729 | 16/25 | 82% | -119 |
-| stop 2.5ATR, target 5.0R, time 120h, window 8, trend on, zone 30/70 | +970 | +571 | +399 | 646 | 28% | +39 | -480 | 14/25 | 70% | -133 |
-| stop 1.5ATR, target 8.0R, time 120h, window 5, trend on, zone 30/70 | +1688 | +551 | +1137 | 644 | 20% | +68 | -500 | 15/25 | 69% | - |
-| stop 1.5ATR, target 8.0R, time 120h, window 5, trend off, zone 20/80 | +1854 | +486 | +1367 | 779 | 20% | +74 | -757 | 16/25 | 80% | - |
-| stop 2.5ATR, target 8.0R, time 120h, window 8, trend on, zone 30/70 | +692 | +324 | +368 | 622 | 27% | +28 | -508 | 10/25 | 88% | - |
+| stop 1.5ATR, target 8.0R, time 120h, window 8, trend off, zone 30/70 | +2729 | +2309 | +420 | 1047 | 20% | +109 | -364 | 14/25 | 62% | +1117 |
+| stop 1.5ATR, target 8.0R, time 120h, window 5, trend on, zone 30/70 | +1560 | +423 | +1137 | 641 | 20% | +62 | -500 | 15/25 | 78% | -100 |
+| stop 4.0ATR, target 4.0R, time 120h, window 8, trend off, zone 30/70 | +281 | +122 | +158 | 526 | 39% | +11 | -256 | 14/25 | 81% | -105 |
+| stop 3.0ATR, target 8.0R, time 120h, window 8, trend off, zone 20/80 | +243 | +227 | +16 | 606 | 28% | +10 | -536 | 13/25 | 90% | -139 |
 
 ## pionex_majors (£200 start)
 250 of 1728 settings make money in both halves; 5 of 6 stress-tested top ones survive 2x fees.
@@ -37,13 +33,13 @@ Current setting: P&L $+2751 (train +849, test +1902), 108 trades, worst month $-
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees | pass/fail |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| stop 1.5ATR, target 5.0R, time 120h, window 5, trend off, zone 30/70 | +11457 | +5669 | +5788 | 337 | 26% | +458 | -911 | 12/25 | 35% | +11213 | 14/7 |
+| stop 1.5ATR, target 5.0R, time 120h, window 5, trend off, zone 30/70 | +11359 | +5669 | +5690 | 338 | 26% | +454 | -911 | 12/25 | 35% | +11117 | 14/7 |
 | stop 2.5ATR, target 3.0R, time 120h, window 5, trend off, zone 30/70 | +10013 | +5562 | +4451 | 270 | 37% | +401 | -1037 | 14/25 | 23% | +8555 | 10/3 |
 | stop 3.0ATR, target 2.0R, time 120h, window 5, trend off, zone 30/70 | +7846 | +4688 | +3158 | 258 | 42% | +314 | -1050 | 15/25 | 13% | +7107 | 9/3 |
-| stop 1.0ATR, target 8.0R, time 120h, window 5, trend off, zone 30/70 | +14255 | +4381 | +9874 | 387 | 18% | +570 | -1741 | 13/25 | 27% | +7563 | 14/8 |
+| stop 1.0ATR, target 8.0R, time 120h, window 5, trend off, zone 30/70 | +14157 | +4381 | +9776 | 388 | 18% | +566 | -1741 | 13/25 | 27% | +7468 | 14/8 |
 | stop 4.0ATR, target 2.0R, time 120h, window 5, trend off, zone 30/70 | +7612 | +4333 | +3279 | 229 | 45% | +304 | -626 | 16/25 | 13% | +6761 | 7/1 |
 | stop 3.0ATR, target 3.0R, time 120h, window 5, trend off, zone 30/70 | +8035 | +4175 | +3860 | 244 | 38% | +321 | -1004 | 14/25 | 17% | - | 9/4 |
-| stop 1.5ATR, target 4.0R, time 120h, window 5, trend off, zone 30/70 | +8294 | +4147 | +4147 | 347 | 27% | +332 | -1030 | 14/25 | 18% | - | 10/4 |
+| stop 1.5ATR, target 4.0R, time 120h, window 5, trend off, zone 30/70 | +8196 | +4147 | +4049 | 348 | 27% | +328 | -1030 | 14/25 | 18% | - | 10/4 |
 | stop 2.5ATR, target 3.0R, time 120h, window 5, trend off, zone 20/80 | +6881 | +4142 | +2739 | 235 | 35% | +275 | -992 | 15/25 | 18% | - | 7/3 |
 
 Next: Claude picks the best robust setting per book for the 16 Nov review (research/ftmo-pionex-frameworks.md). Nothing changes in the live paper bots until Lewis says yes.
