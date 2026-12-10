@@ -1,5 +1,5 @@
 # CONFLUENCE sweep: 1728 settings x 3 books, last 730 days of 1h bars
-Updated 2026-12-09 11:51 UTC on 16 free GitHub machines (public hq-sims repo) in 1 min. Paper maths only. Train = before 2026-04-10, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
+Updated 2026-12-10 03:30 UTC on 16 free GitHub machines (public hq-sims repo) in 1 min. Paper maths only. Train = before 2026-04-10, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
 
 ## pionex (£200 start)
 2 of 1728 settings make money in both halves; 1 of 2 stress-tested top ones survive 2x fees.
@@ -7,11 +7,11 @@ Current setting: P&L £-113 (train -113, test +0), 13 trades, worst month £-73
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|---|
-| stop 3.0ATR, target 8.0R, time 120h, window 8, trend off, zone 20/80 | +362 | +227 | +136 | 609 | 28% | +14 | -536 | 14/25 | 90% | -139 |
-| stop 4.0ATR, target 8.0R, time 120h, window 8, trend off, zone 20/80 | +604 | +535 | +69 | 515 | 37% | +24 | -324 | 13/25 | 75% | +258 |
+| stop 3.0ATR, target 8.0R, time 120h, window 8, trend off, zone 20/80 | +342 | +227 | +116 | 610 | 28% | +14 | -536 | 14/25 | 90% | -139 |
+| stop 4.0ATR, target 8.0R, time 120h, window 8, trend off, zone 20/80 | +584 | +535 | +49 | 516 | 37% | +23 | -324 | 13/25 | 75% | +238 |
 
 ## pionex_majors (£200 start)
-250 of 1728 settings make money in both halves; 5 of 6 stress-tested top ones survive 2x fees.
+252 of 1728 settings make money in both halves; 5 of 6 stress-tested top ones survive 2x fees.
 Current setting: P&L £+527 (train +166, test +361), 119 trades, worst month £-124
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees |
@@ -26,7 +26,7 @@ Current setting: P&L £+527 (train +166, test +361), 119 trades, worst month £-
 | stop 3.0ATR, target 4.0R, time 120h, window 5, trend off, zone 30/70 | +981 | +543 | +437 | 240 | 36% | +39 | -245 | 15/25 | 72% | - |
 
 ## funded ($10000 start)
-529 of 1728 settings make money in both halves; 10 of 10 stress-tested top ones survive 2x fees.
+530 of 1728 settings make money in both halves; 10 of 10 stress-tested top ones survive 2x fees.
 Current setting: P&L $+2751 (train +751, test +2000), 108 trades, worst month $-579, 3 passes / 1 fails
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees | pass/fail |
