@@ -1,5 +1,5 @@
 # CONFLUENCE sweep: 1728 settings x 3 books, last 730 days of 1h bars
-Updated 2026-12-12 09:55 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-04-13, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
+Updated 2026-12-13 04:51 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-04-13, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
 
 ## pionex (£200 start)
 1 of 1728 settings make money in both halves; 0 of 1 stress-tested top ones survive 2x fees.
@@ -7,7 +7,7 @@ Current setting: P&L £-113 (train -113, test +0), 13 trades, worst month £-73
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|---|
-| stop 3.0ATR, target 8.0R, time 120h, window 8, trend off, zone 20/80 | +302 | +207 | +96 | 612 | 28% | +12 | -536 | 13/25 | 90% | -139 |
+| stop 2.5ATR, target 5.0R, time 120h, window 8, trend on, zone 30/70 | +1041 | +539 | +502 | 641 | 28% | +42 | -480 | 14/25 | 71% | -159 |
 
 ## pionex_majors (£200 start)
 249 of 1728 settings make money in both halves; 5 of 6 stress-tested top ones survive 2x fees.
