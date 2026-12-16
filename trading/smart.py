@@ -595,14 +595,8 @@ def live():
         st["copy_gate"] = today
         STATE.write_text(json.dumps(st, indent=1))
         msg.append(f"🎯 Copy bot passed the go-live bar: {len(tr)} paper trades, +£{pnl:.2f}. You said yes (7 Dec) to £{gate.get('pot_gbp', 20)} live. "
-                   "Claude is building the live route now; you'll get one message when it needs money moved or a login.")
-        try:
-            import subprocess
-            subprocess.run([sys.executable, str(HERE.parent / "village" / "board.py"), "post", "Trading", "Night Builder",
-                            f"Code job: copy_lewis passed {len(tr)} trades +£{pnl:.2f}. Lewis approved £{gate.get('pot_gbp', 20)} live (pots.json copy_live). "
-                            "Build the live copy route on the venue holding his money, ring-fenced, kill at 50% of pot, tests first."], check=False)
-        except Exception as e:
-            print("gate board post failed:", e)
+                   "The Pionex copy route (pionex_copy.py) is armed: from the next copy trade it trades for real on any coin that has a bot "
+                   "on the 'HQ Copy' signal. No bot yet = paper only, and you'll get the app steps when a trade fires.")
     if events:
         rh = [e for e in events if " OPEN " in e and " LONG " in e and e.split(" OPEN ")[1].split()[0] in ROBINHOOD]
         msg.append("PAPER trades (no real money), SMART race:\n" + "\n".join(events)
