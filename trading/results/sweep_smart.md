@@ -1,5 +1,5 @@
 # SMART sweep: 1296 settings, last 200 days (Hyperliquid 1h/4h + real funding, £200 per book)
-Updated 2026-12-17 06:16 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-10-11, test = after. '2x fees' = same setting with double fees.
+Updated 2026-12-17 13:37 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-10-11, test = after. '2x fees' = same setting with double fees.
 
 ## trend_lewis
 0 of 3 distinct settings make money in both halves.
@@ -18,7 +18,7 @@ Current: P&L £-21 (train -21, test -0), 107 trades, worst month £-12
 | none pass | | | | | | | | | |
 
 ## bbsq_lewis
-24 of 144 distinct settings make money in both halves.
+21 of 144 distinct settings make money in both halves.
 Current: P&L £+251 (train +266, test -16), 133 trades, worst month £-25
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
@@ -31,7 +31,7 @@ Current: P&L £+251 (train +266, test -16), 133 trades, worst month £-25
 | stop 2.5ATR, target 2.0R, time 120h, squeeze 3 bars | +66 | +37 | +29 | 125 | 46% | -57 | 3/7 | 29% | +45 |
 
 ## bbsq_pro
-18 of 144 distinct settings make money in both halves.
+16 of 144 distinct settings make money in both halves.
 Current: P&L £+65 (train +68, test -3), 133 trades, worst month £-9
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
@@ -45,7 +45,7 @@ Current: P&L £+65 (train +68, test -3), 133 trades, worst month £-9
 
 ## movers_lewis
 0 of 3 distinct settings make money in both halves.
-Current: P&L £-113 (train -74, test -39), 253 trades, worst month £-76
+Current: P&L £-115 (train -56, test -59), 256 trades, worst month £-90
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
@@ -53,7 +53,7 @@ Current: P&L £-113 (train -74, test -39), 253 trades, worst month £-76
 
 ## movers_pro
 0 of 3 distinct settings make money in both halves.
-Current: P&L £-17 (train -17, test -0), 364 trades, worst month £-15
+Current: P&L £-9 (train -9, test -0), 363 trades, worst month £-16
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
