@@ -1,5 +1,5 @@
 # SMART sweep: 1296 settings, last 200 days (Hyperliquid 1h/4h + real funding, £200 per book)
-Updated 2026-12-26 06:23 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-10-20, test = after. '2x fees' = same setting with double fees.
+Updated 2026-12-26 13:34 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-10-20, test = after. '2x fees' = same setting with double fees.
 
 ## trend_lewis
 0 of 3 distinct settings make money in both halves.
@@ -18,40 +18,42 @@ Current: P&L £-22 (train -25, test +2), 110 trades, worst month £-13
 | none pass | | | | | | | | | |
 
 ## bbsq_lewis
-6 of 144 distinct settings make money in both halves.
-Current: P&L £+170 (train +184, test -15), 132 trades, worst month £-25
+12 of 144 distinct settings make money in both halves.
+Current: P&L £+174 (train +189, test -15), 131 trades, worst month £-25
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| stop 2.0ATR, target 2.0R, time 120h, squeeze 10 bars | +57 | +34 | +23 | 91 | 40% | -38 | 3/7 | 39% | +35 |
-| stop 2.5ATR, target 2.0R, time 120h, squeeze 6 bars | +47 | +37 | +10 | 114 | 48% | -58 | 3/7 | 29% | +41 |
-| stop 2.0ATR, target 3.0R, time 240h, squeeze 6 bars | +32 | +17 | +15 | 90 | 31% | -20 | 3/7 | 30% | +25 |
-| stop 2.5ATR, target 3.0R, time 120h, squeeze 3 bars | +65 | +57 | +8 | 121 | 45% | -57 | 4/7 | 23% | +24 |
-| stop 1.5ATR, target 3.0R, time 120h, squeeze 10 bars | +72 | +66 | +6 | 93 | 30% | -44 | 3/7 | 41% | +35 |
-| stop 2.0ATR, target 2.0R, time 240h, squeeze 6 bars | +23 | +8 | +16 | 101 | 41% | -21 | 3/7 | 36% | +70 |
+| stop 2.0ATR, target 3.0R, time 120h, squeeze 3 bars | +67 | +48 | +19 | 134 | 39% | -68 | 4/7 | 40% | +50 |
+| stop 2.0ATR, target 2.0R, time 120h, squeeze 10 bars | +60 | +37 | +23 | 90 | 40% | -38 | 3/7 | 39% | +38 |
+| stop 2.0ATR, target 2.0R, time 240h, squeeze 6 bars | +115 | +99 | +16 | 101 | 42% | -21 | 3/7 | 27% | +79 |
+| stop 2.5ATR, target 3.0R, time 120h, squeeze 3 bars | +93 | +80 | +13 | 121 | 45% | -57 | 5/7 | 22% | +88 |
+| stop 2.0ATR, target 2.0R, time 120h, squeeze 3 bars | +30 | +20 | +10 | 142 | 42% | -65 | 3/7 | 42% | +5 |
+| stop 2.5ATR, target 2.0R, time 120h, squeeze 6 bars | +50 | +40 | +10 | 113 | 49% | -58 | 3/7 | 29% | +37 |
 
 ## bbsq_pro
-3 of 144 distinct settings make money in both halves.
-Current: P&L £+26 (train +29, test -3), 132 trades, worst month £-8
+5 of 144 distinct settings make money in both halves.
+Current: P&L £+27 (train +30, test -3), 131 trades, worst month £-8
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| stop 2.0ATR, target 2.0R, time 120h, squeeze 10 bars | +5 | +2 | +3 | 91 | 40% | -9 | 3/7 | 11% | +2 |
-| stop 2.0ATR, target 2.0R, time 120h, squeeze 6 bars | +14 | +13 | +0 | 124 | 46% | -7 | 3/7 | 10% | +11 |
-| stop 1.5ATR, target 3.0R, time 120h, squeeze 10 bars | +1 | +0 | +1 | 93 | 30% | -12 | 3/7 | 13% | -1 |
+| stop 2.5ATR, target 2.0R, time 120h, squeeze 3 bars | +10 | +8 | +2 | 124 | 45% | -18 | 3/7 | 10% | -0 |
+| stop 1.0ATR, target 4.0R, time 120h, squeeze 10 bars | +5 | +3 | +2 | 99 | 23% | -13 | 3/7 | 14% | +3 |
+| stop 2.0ATR, target 2.0R, time 120h, squeeze 10 bars | +5 | +2 | +3 | 90 | 40% | -9 | 3/7 | 11% | +3 |
+| stop 2.0ATR, target 2.0R, time 240h, squeeze 3 bars | +11 | +11 | +0 | 114 | 40% | -9 | 3/7 | 11% | +8 |
+| stop 2.0ATR, target 2.0R, time 120h, squeeze 6 bars | +20 | +20 | +0 | 123 | 46% | -7 | 3/7 | 10% | +17 |
 
 ## movers_lewis
 0 of 3 distinct settings make money in both halves.
-Current: P&L £-100 (train -100, test +0), 66 trades, worst month £-64
+Current: P&L £-102 (train -102, test +0), 65 trades, worst month £-62
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
 | none pass | | | | | | | | | |
 
 ## movers_pro
-1 of 3 distinct settings make money in both halves.
-Current: P&L £+18 (train +3, test +15), 358 trades, worst month £-18
+0 of 3 distinct settings make money in both halves.
+Current: P&L £+8 (train -6, test +14), 358 trades, worst month £-17
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| 24h move 8% | +18 | +3 | +15 | 358 | 40% | -18 | 4/7 | 18% | +10 |
+| none pass | | | | | | | | | |
