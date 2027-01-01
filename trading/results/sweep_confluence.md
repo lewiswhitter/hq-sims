@@ -1,5 +1,5 @@
 # CONFLUENCE sweep: 1728 settings x 3 books, last 730 days of 1h bars
-Updated 2026-12-31 20:08 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-05-02, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
+Updated 2027-01-01 07:23 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-05-02, test = after. 'Passes' = both halves make money; '2x fees' column = same setting with double fees (the top ones only).
 
 ## pionex (£200 start)
 35 of 1728 settings make money in both halves; 2 of 5 stress-tested top ones survive 2x fees.
@@ -7,17 +7,17 @@ Current setting: P&L £-120 (train -120, test +0), 12 trades, worst month £-120
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|---|
-| stop 2.0ATR, target 5.0R, time 48h, window 2, trend on, zone 20/80 | +759 | +446 | +313 | 180 | 33% | +32 | -95 | 12/24 | 71% | -112 |
-| stop 2.0ATR, target 8.0R, time 48h, window 2, trend on, zone 20/80 | +807 | +615 | +192 | 180 | 33% | +34 | -107 | 12/24 | 65% | +565 |
-| stop 2.0ATR, target 8.0R, time 120h, window 5, trend on, zone 30/70 | +1102 | +383 | +719 | 544 | 24% | +46 | -400 | 13/24 | 82% | -123 |
+| stop 2.0ATR, target 5.0R, time 48h, window 2, trend on, zone 20/80 | +759 | +426 | +333 | 180 | 33% | +32 | -95 | 12/24 | 71% | -112 |
+| stop 2.0ATR, target 8.0R, time 48h, window 2, trend on, zone 20/80 | +807 | +595 | +212 | 180 | 33% | +34 | -107 | 12/24 | 65% | +565 |
 | stop 4.0ATR, target 2.0R, time 120h, window 2, trend on, zone 20/80 | +578 | +365 | +214 | 162 | 46% | +24 | -90 | 11/24 | 37% | +478 |
+| stop 2.0ATR, target 8.0R, time 120h, window 5, trend on, zone 30/70 | +1102 | +363 | +739 | 544 | 24% | +46 | -400 | 13/24 | 82% | -123 |
 | stop 4.0ATR, target 5.0R, time 120h, window 2, trend off, zone 20/80 | +731 | +352 | +379 | 252 | 40% | +30 | -128 | 12/24 | 78% | -129 |
 | stop 4.0ATR, target 5.0R, time 120h, window 2, trend on, zone 20/80 | +542 | +368 | +174 | 156 | 40% | +23 | -90 | 11/24 | 42% | - |
-| stop 3.0ATR, target 8.0R, time 24h, window 2, trend on, zone 30/70 | +465 | +326 | +139 | 233 | 42% | +19 | -169 | 15/24 | 59% | - |
-| stop 2.0ATR, target 8.0R, time 24h, window 2, trend on, zone 20/80 | +463 | +329 | +134 | 182 | 38% | +19 | -134 | 12/24 | 73% | - |
+| stop 2.0ATR, target 8.0R, time 24h, window 2, trend on, zone 20/80 | +476 | +309 | +166 | 183 | 38% | +20 | -134 | 12/24 | 73% | - |
+| stop 3.0ATR, target 8.0R, time 24h, window 2, trend on, zone 30/70 | +473 | +306 | +167 | 234 | 43% | +20 | -169 | 15/24 | 59% | - |
 
 ## pionex_majors (£200 start)
-302 of 1728 settings make money in both halves; 7 of 8 stress-tested top ones survive 2x fees.
+303 of 1728 settings make money in both halves; 7 of 8 stress-tested top ones survive 2x fees.
 Current setting: P&L £+584 (train +280, test +303), 119 trades, worst month £-128
 
 | setting | P&L | train | test | trades | win% | per month | worst month | months up | max DD | 2x fees |
