@@ -1,21 +1,21 @@
 # SMART sweep: 1296 settings, last 200 days (Hyperliquid 1h/4h + real funding, £200 per book)
-Updated 2027-01-01 20:13 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-10-27, test = after. '2x fees' = same setting with double fees.
+Updated 2027-01-02 06:55 UTC on 16 free GitHub machines (public hq-sims repo) in 0 min. Paper maths only. Train = before 2026-10-27, test = after. '2x fees' = same setting with double fees.
 
 ## trend_lewis
-0 of 3 distinct settings make money in both halves.
-Current: P&L £-102 (train -102, test -1), 102 trades, worst month £-87
+1 of 3 distinct settings make money in both halves.
+Current: P&L £-59 (train -88, test +29), 111 trades, worst month £-87
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| none pass | | | | | | | | | |
+| target 3.0R | +128 | +108 | +21 | 96 | 31% | -69 | 4/7 | 28% | +111 |
 
 ## trend_pro
-0 of 3 distinct settings make money in both halves.
-Current: P&L £-13 (train -17, test +3), 119 trades, worst month £-10
+1 of 3 distinct settings make money in both halves.
+Current: P&L £-13 (train -16, test +3), 112 trades, worst month £-10
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| none pass | | | | | | | | | |
+| target 3.0R | +13 | +11 | +3 | 104 | 30% | -17 | 4/7 | 10% | +11 |
 
 ## bbsq_lewis
 8 of 144 distinct settings make money in both halves.
@@ -39,17 +39,17 @@ Current: P&L £+7 (train +11, test -4), 129 trades, worst month £-7
 | none pass | | | | | | | | | |
 
 ## movers_lewis
-0 of 3 distinct settings make money in both halves.
-Current: P&L £-108 (train -108, test +0), 33 trades, worst month £-84
+1 of 3 distinct settings make money in both halves.
+Current: P&L £-100 (train -100, test +0), 35 trades, worst month £-64
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| none pass | | | | | | | | | |
+| 24h move 12% | +90 | +72 | +18 | 161 | 41% | -104 | 2/7 | 39% | +71 |
 
 ## movers_pro
 1 of 3 distinct settings make money in both halves.
-Current: P&L £-19 (train -32, test +13), 346 trades, worst month £-14
+Current: P&L £-20 (train -32, test +12), 346 trades, worst month £-14
 
 | setting | P&L | train | test | trades | win% | worst month | months up | max DD | 2x fees |
 |---|---|---|---|---|---|---|---|---|---|
-| 24h move 12% | +5 | +2 | +3 | 161 | 40% | -16 | 2/7 | 15% | -1 |
+| 24h move 12% | +11 | +9 | +3 | 160 | 41% | -17 | 3/7 | 15% | +3 |
